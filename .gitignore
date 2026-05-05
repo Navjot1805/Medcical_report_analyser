@@ -1,0 +1,52 @@
+# 🔥 Python
+backend/.env
+
+backend/.env
+__pycache__/
+*.pyc
+
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 🔥 Virtual Environment
+env/
+venv/
+ENV/
+
+# 🔥 FastAPI / logs
+*.log
+
+# 🔥 OS files
+.DS_Store
+Thumbs.db
+
+# 🔥 VS Code
+.vscode/
+
+# 🔥 Environment variables (IMPORTANT)
+.env
+
+# 🔥 Database (if local)
+*.db
+*.sqlite3
+
+# 🔥 Node / frontend (if you have React/Vite etc.)
+node_modules/
+dist/
+build/
+
+# 🔥 OneDrive temp files (important in your case)
+*.tmp
+~$*
+
+# 🔥 Coverage / testing
+.coverage
+htmlcov/
+
+# 🔥 Migrations cache (optional)
+*.sqlite
+
+# ❗ DO NOT IGNORE YOUR ACTUAL CODE
+# (make sure backend/ and frontend/ are NOT here)
